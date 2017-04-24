@@ -1,0 +1,7 @@
+Bridging-Header 
+
+cocoapod create
+ココアポット作成時にObjective-cでコーディングしたコードはSwiftで使用するとき
+Bridging-Headerが必要になるが、それをCocoapod内に組み込んだ状態で提供すれば、ライブラリを使用する側はわざわざ
+Bridging-Headerを入れる手間を省くことができる。
+Bridging-Headerを入れる手間を省いたものがここのGithubに乗せてある。
